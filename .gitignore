@@ -1,5 +1,5 @@
-/.tmp/driveupload/
-/.tmp/driveupload.zip
+.tmp.driveupload/
+.tmp.driveupload.zip
 # Playwright
 node_modules/
 /test-results/

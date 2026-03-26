@@ -10,6 +10,7 @@ import { chromium } from 'playwright';
 
   const emailInput = facebookPage.locator('input[name="email"]');
   const passInput = facebookPage.locator('input[name="pass"]')
+  
   await Promise.all([
     page.waitForURL("https://facebook.com"),
     page.click("#u_0_5_cF")

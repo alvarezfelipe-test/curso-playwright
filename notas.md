@@ -2,7 +2,7 @@
 
 ## Modos de funcionamiento
 1. Capacidad de ejecucion headless (sin interfaz grafica), consume menos recursos.
-2. Capacidad de ejecucion headful, se ejecuta mediante el navegador con muestras visuales de como se ejecutan los casos, consume mas recursos.
+2. Capacidad de ejecucion headfull, se ejecuta mediante el navegador con muestras visuales de como se ejecutan los casos, consume mas recursos.
 
 ## Casos de uso tipicos
 - Pruebas E2E
@@ -28,5 +28,5 @@
 3. npx playwright test --debug: ejecuta los test en modo debug, pausando los test en los momentos donde haya un bug
 4. npx playwright codegen: genera codigo automatizado
 
-## Contexto
+## Context = Contexto
 Es como una ventana de incógnito con su propio conjunto de cookies, localStorage/sessionStorage, cache, permisos, geolocalización, idioma, user agent, viewport, etc.

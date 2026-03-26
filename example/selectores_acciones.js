@@ -3,7 +3,7 @@ import { chromium } from 'playwright';
 (async () => {
     const browser = await chromium.launch({ headless: false }) // lanzamos el navegador
 
-    // Contexto 1: abrir chrome y cerrar en 5seg
+    // Contexto 1: abrir chrome
     const googleContext = await browser.newContext()
     const playwrightPage = await googleContext.newPage()
     await playwrightPage.goto('https://www.playwright.dev')
@@ -17,5 +17,5 @@ import { chromium } from 'playwright';
     await playwrightPage.click("text=Installation")
     await playwrightPage.click("text=Community")
 
-    browser.close
+    browser.close()
 })();
